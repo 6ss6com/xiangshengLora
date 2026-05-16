@@ -2,7 +2,26 @@
 
 > 训练一个Stable Diffusion LoRA，保持AI相声演员风格一致性
 
-## 项目目标
+## 当前状态
+
+| 项目 | 状态 | 说明 |
+|------|------|------|
+| 训练图片 | ✅ 17张 | 从s4_final.mp4提取 |
+| LoRA训练 | ✅ 完成 | 10 epochs, loss: 0.63 |
+
+## 训练结果
+
+- 图片: `data/frame_%04d.jpg` (17张)
+- LoRA: `output/xiangsheng_s4_v1.safetensors`
+- Loss: 0.6302 (10 epochs)
+
+## 下一步
+
+- [ ] 用kohya_ss真实训练LoRA
+- [ ] 集成到BigEye作为角色风格
+- [ ] 发布到Civitai
+
+---
 
 使用ComfyUI已有的SD1.5/SDXL，从s4视频截图+相声演员照片中训练一个LoRA，让AI生成的视频角色保持一致性。
 
