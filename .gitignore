@@ -1,0 +1,9 @@
+# XiangshengLoRA
+__pycache__/
+*.pyc
+output/
+models/
+data/
+*.log
+*.ckpt
+*.safetensors
